@@ -29,8 +29,8 @@ A Python-based image download tool that embodies the Ubuntu philosophy of commun
 ### Setup
 1. Clone or download the script
 ```
-git clone <repository-url>
-cd ubuntu-image-fetcher
+git clone git@github.com:Steph-K10/Ubuntu_Requests.git
+cd Ubuntu_Requests
 ```
 
 2. Create a virtual environment
